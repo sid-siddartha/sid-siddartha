@@ -194,9 +194,6 @@ An intelligent fitness application that provides **real-time posture correction*
 
 
 
-> Replace the links above with your actual profile URLs.
-
----
 
 # 📫 Let's Connect
 
