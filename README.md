@@ -193,43 +193,9 @@ An intelligent fitness application that provides **real-time posture correction*
 
 ---
 
-# 📈 GitHub Stats
 
-<div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sid-siddartha&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sid-siddartha&layout=compact&theme=tokyonight&hide_border=true&border_radius=10"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=sid-siddartha&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 💻 Coding Profiles
-
-<div align="center">
-
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-200%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-<a href="https://www.hackerrank.com/">
-<img src="https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/user/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-</div>
 
 > Replace the links above with your actual profile URLs.
 
@@ -251,15 +217,7 @@ An intelligent fitness application that provides **real-time posture correction*
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<!-- Add Portfolio Later -->
 
-</div>
-
----
-
-<div align="center">
-
-### ⭐ *"Always learning. Always building."*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:4F46E5,35:6D28D9,70:7C3AED,100:A855F7"/>
 
