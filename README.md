@@ -27,9 +27,6 @@
 </a>
 -->
 
-<br><br>
-
-![](https://komarev.com/ghpvc/?username=sid-siddartha&style=flat-square&color=7C3AED)
 
 </div>
 
